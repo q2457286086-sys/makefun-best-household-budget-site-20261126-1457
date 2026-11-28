@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Household Ledger — a budget site that does the maths</title>
+<meta name="description" content="Plan a household budget, check it against the 50/30/20 rule, set a savings goal and work out a debt payoff date. All in the browser, no account.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c2733'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23faf8f3' font-family='Georgia,serif'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">Household Ledger</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/planner">Planner</a>
+      <a href="#/goals">Goals &amp; debt</a>
+      <a href="#/guides">Guides</a>
+      <a href="#/about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Figures are worked examples in US dollars per month; replace them with your own in the planner.
+    Average spending shares are from the Bureau of Labor Statistics, Consumer Expenditure Survey 2023.
+    Household Ledger runs entirely in your browser and stores your budget only on your own device.</p>
+    <p>Not financial advice — a planning tool.</p>
+  </div>
+</footer>
+</body>
+</html>
